@@ -1,2 +1,12 @@
-# suhuf-print-price-calculator
-Free book print price calculator by Suhuf Printing &amp; Publishing.
+# Suhuf Public Printing Calculator v1.0
+
+A free browser-based estimator for book printing costs, developed by Suhuf Printing & Publishing. This repository contains the public calculator only.
+
+## Usage
+Download index.html and open it in a modern browser. Enter the requested book specifications to obtain an estimate. Prices are indicative, not binding quotations, and may change.
+
+## Contributing
+Issues and pull requests are welcome. Please include reproducible examples when reporting calculation errors. This is an experimental community release.
+
+## License
+MIT. Third-party assets retain their own licenses; Suhuf branding is not licensed for endorsement.
