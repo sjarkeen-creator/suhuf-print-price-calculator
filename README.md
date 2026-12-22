@@ -10,3 +10,11 @@ Issues and pull requests are welcome. Please include reproducible examples when 
 
 ## License
 MIT. Third-party assets retain their own licenses; Suhuf branding is not licensed for endorsement.
+
+## العربية
+
+حاسبة مجانية لتقدير تكلفة طباعة الكتب. الأسعار تقديرية وليست عروضاً ملزمة.
+
+## Türkçe
+
+Kitap baskı maliyetini tahmin eden ücretsiz hesaplama aracı. Fiyatlar tahminidir, bağlayıcı teklif değildir.
