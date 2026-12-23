@@ -1,8 +1,8 @@
 # Suhuf Public Printing Calculator v1.0
 
-**[Open the tool online | تشغيل الأداة مباشرة | Aracı çevrimiçi aç](https://sjarkeen-creator.github.io/suhuf-print-price-calculator/)**
+**Developer preview only — tariff not commercially approved. Do not distribute to customers or use for quotations.**
 
-A free browser-based estimator for book printing costs, developed by Suhuf Printing & Publishing. This repository contains the public calculator only.
+A free browser-based estimator for book printing costs, developed by Suhuf Printing & Publishing. This repository contains the experimental calculator only.
 
 ## Usage
 Download index.html and open it in a modern browser. Enter the requested book specifications to obtain an estimate. Prices are indicative, not binding quotations, and may change.
